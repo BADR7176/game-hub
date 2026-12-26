@@ -1,0 +1,9 @@
+workflows:
+  apk:
+    environment:
+      flutter: stable
+      java: 17
+    scripts:
+      - bash build.sh
+    artifacts:
+      - build/app/outputs/flutter-apk/*.apk
